@@ -3,13 +3,27 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Toxsik Itertail - Ігрова компанія</title>
-  <link rel="stylesheet" href="style.css">
+  <title>Toxsik Intertail - Ігрова компанія</title>
+  <link rel="icon" href="img/favicon.ico" type="image/x-icon">
+  <!-- 1. Зовнішній файл стилів -->
+  <link rel="stylesheet" href="css/style.css">
+  <!-- 2. Внутрішні стилі через тег style -->
+  <style>
+    .tagline-highlight {
+      color: #00ff88;
+      letter-spacing: 0.5px;
+    }
+    .roadmap-list li {
+      margin-bottom: 6px;
+    }
+  </style>
 </head>
 <body>
   <header>
-    <h1>Toxsik Itertail</h1>
-    <p>Вхід у світ гри, якої ви не забудете</p>
+    <img src="img/logo.svg" alt="Логотип Toxsik Intertail" width="48" height="48">
+    <!-- 3. Вбудований стиль (inline) -->
+    <h1 style="color: #e63946; text-transform: uppercase; margin: 8px 0;">Toxsik Intertail</h1>
+    <p class="tagline-highlight">Вхід у світ гри, якої ви не забудете</p>
   </header>
 
   <nav>
@@ -20,23 +34,71 @@
     <a href="contact.html">Контакти</a>
   </nav>
 
-  <div class="content">
-    <h2>Головна</h2>
-    <p>Ласкаво просимо до Toxsik Itertail — нової ери в геймінгу. Створюємо ігри, що захоплюють та інтригують.</p>
-    <button class="rickroll-button" onclick="window.open('https://www.youtube.com/watch?v=dQw4w9WgXcQ')">Ексклюзивний трейлер</button>
-  
-<button class="rickroll-button" onclick="window.open('https://www.youtube.com/watch?v=OyDyOweu-PA')">Тільки сьогодні -100% знижка!</button>
-<button class="rickroll-button" onclick="window.open('https://www.youtube.com/watch?v=OyDyOweu-PA')">Не пропустіть нову гру!</button>
+  <div class="layout-wrapper">
+    <main class="content card-box accent-border">
+      <h2>Головна</h2>
+      <p>Ласкаво просимо до <strong>Toxsik Intertail</strong> — нової ери в геймінгу. Створюємо ігри, що захоплюють та інтригують.</p>
 
+      <button class="rickroll-button" onclick="window.open('https://www.youtube.com/watch?v=dQw4w9WgXcQ')">Ексклюзивний трейлер</button>
+      <button class="rickroll-button" onclick="window.open('https://www.youtube.com/watch?v=OyDyOweu-PA')">Тільки сьогодні -100% знижка!</button>
+      <button class="rickroll-button" onclick="window.open('https://www.youtube.com/watch?v=OyDyOweu-PA')">Не пропустіть нову гру!</button>
+
+      <h3>Каталог проєктів студії</h3>
+      <table class="games-table">
+        <thead>
+          <tr>
+            <th>Назва гри</th>
+            <th>Жанр</th>
+            <th>Статус розробки</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Toxic Dungeon</td>
+            <td>Action Roguelike</td>
+            <td>Реліз 1.2</td>
+          </tr>
+          <tr>
+            <td>Mutant Arena</td>
+            <td>PvP Arena Fighter</td>
+            <td>Відкрита бета</td>
+          </tr>
+          <tr>
+            <td>Cyber Reality Break</td>
+            <td>Sci-Fi RPG</td>
+            <td>У розробці</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h3>Етапи найближчих оновлень</h3>
+      <ol class="roadmap-list">
+        <li>Вихід патчу з новим секретним босом у Toxic Dungeon.</li>
+        <li>Запуск рейтингового сезону в Mutant Arena.</li>
+        <li>Публікація закритого демо для учасників спільноти.</li>
+      </ol>
+    </main>
+
+    <aside class="sidebar card-box text-muted">
+      <h3>Наші переваги</h3>
+      <ul>
+        <li>Власний ігровий рушій</li>
+        <li>Оптимізація під ПК та мобільні пристрої</li>
+        <li>Активна підтримка спільноти</li>
+      </ul>
+      <p><a href="secret.html" style="color: #00ff88;">Таємна кімната гравця</a></p>
+    </aside>
   </div>
 
-  <div class="ads">
+  <div class="ads card-box">
     <h3>🔊 Реклама</h3>
     <p>Тут могла бути ваша реклама. Зв'яжіться з нами для співпраці!</p>
   </div>
 
   <footer>
-    <p>&copy; 2025 Toxsik Itertail. Всі права захищено.</p>
+    <p>&copy; 2026 Toxsik Intertail. Всі права захищено.</p>
   </footer>
+
+  <script src="js/main.js"></script>
 </body>
 </html>
