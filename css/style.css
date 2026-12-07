@@ -17,10 +17,86 @@ nav a {
   text-decoration: none;
   display: inline-block;
   font-weight: 600;
+  transition: color 0.25s ease;
 }
 
 nav a:hover {
   color: #00ff88;
+}
+
+/* CSS Анімація пульсації логотипа */
+@keyframes neonPulse {
+  0% {
+    transform: scale(1);
+    filter: drop-shadow(0 0 4px #00ff88);
+  }
+  50% {
+    transform: scale(1.1);
+    filter: drop-shadow(0 0 14px #00ff88);
+  }
+  100% {
+    transform: scale(1);
+    filter: drop-shadow(0 0 4px #00ff88);
+  }
+}
+
+.logo-animated {
+  animation: neonPulse 2.6s infinite ease-in-out;
+  vertical-align: middle;
+}
+
+/* Стилізація зображень <img>: рамки, тіні, заокруглення, плавне масштабування */
+.media-preview {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 16px auto;
+  border: 2px solid #00ff88;
+  border-radius: 10px;
+  box-shadow: 0 8px 24px rgba(0, 255, 136, 0.22);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.media-preview:hover {
+  transform: scale(1.02);
+  box-shadow: 0 12px 32px rgba(230, 57, 70, 0.35);
+}
+
+.png-badge {
+  display: block;
+  margin: 12px auto;
+  border-radius: 50%;
+  border: 2px solid #ffd700;
+  box-shadow: 0 4px 16px rgba(255, 215, 0, 0.25);
+  transition: transform 0.3s ease;
+}
+
+.png-badge:hover {
+  transform: rotate(8deg) scale(1.06);
+}
+
+.graphics-showcase {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-around;
+  gap: 16px;
+  background-color: #111111;
+  border: 1px solid #2e2e2e;
+  border-radius: 8px;
+  padding: 16px;
+  margin-top: 18px;
+}
+
+.canvas-box {
+  text-align: center;
+}
+
+#studioCanvas {
+  background-color: #0a0a0a;
+  border: 2px solid #e63946;
+  border-radius: 8px;
+  box-shadow: 0 4px 18px rgba(230, 57, 70, 0.25);
 }
 
 .layout-wrapper {
@@ -93,10 +169,12 @@ nav a:hover {
   border-radius: 4px;
   cursor: pointer;
   font-weight: bold;
+  transition: background-color 0.25s ease, transform 0.2s ease;
 }
 
 .rickroll-button:hover {
   background-color: #ff6b81;
+  transform: translateY(-2px);
 }
 
 @media screen and (max-width: 768px) {
